@@ -80,7 +80,7 @@ function Gauge({ bmi }) {
         <Legend label="Over" color="#ffd56b" />
         <Legend label="Obesity" color="#ff6b6b" />
       </View>
-      <Text style={[styles.gaugeLabel, { color }]}>{label}</Text>
+      {/* <Text style={[styles.gaugeLabel, { color }]}>{label}</Text> */}
     </View>
   );
 }
@@ -491,7 +491,7 @@ const styles = StyleSheet.create({
     marginTop: 6,
     fontWeight: "900",
     letterSpacing: 0.3,
-    alignSelf: "center",
+    alignSelf: "left",
   },
 
   idealText: { color: "#cfe6ff", fontWeight: "700" },
